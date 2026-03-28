@@ -2602,6 +2602,7 @@ frappe.views.ListView = class ListView extends frappe.views.BaseList {
 		}
 
 		params.forEach((value, field) => {
+			if (field === "frm") return;
 			let doctype = null;
 
 			let value_array;
